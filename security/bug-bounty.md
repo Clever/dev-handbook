@@ -78,6 +78,8 @@ Clever's bug bounty has four products in scope:
 * Application Dashboard (https://apps.clever.com)
 * Clever API (https://api.clever.com)
 
+> **Note:** Automatic sandbox district provisioning for HackerOne researchers is temporarily unavailable while Clever makes security improvements. The sandbox district steps below will not work during this time. Until provisioning is restored, please test only against accounts you yourself own, as described in the coordinated disclosure rules above. Please reach out with any questions to security@clever.com.
+
 These products all work together. To get access to accounts for testing, follow these instructions:
 
 **Create an application developer account**
