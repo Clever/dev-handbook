@@ -125,7 +125,7 @@ $ godep update github.com/Clever/worker/...
 
 ## How do I...?
 
-### vendor my depedencies
+### vendor my dependencies
 
 1. Can you build your project yet?
   - If `go build` produces an executable, you're all set.
@@ -151,7 +151,7 @@ $ godep update github.com/Clever/worker/...
 1. Can you build your project with this dependency?
   - If `go build` produces an executable, you're all set.
   - `godep: Package (X) not found` -- godep requires that *all* packages are in your `GOPATH`.
-    - `godep restore` will copy all dependecies in your `vendor/` directory into your `GOPATH`.
+    - `godep restore` will copy all dependencies in your `vendor/` directory into your `GOPATH`.
     - Warning: this will checkout different versions of your `GOPATH` libraries if they do not match
   - If it doesn't, you may need to pull in your requirements using `go get <dependency URL>`.
 2. run `make vendor`
@@ -164,11 +164,11 @@ $ godep update github.com/Clever/worker/...
 1. Can you build your project with this dependency?
   - If `go build` produces an executable, you're all set.
   - `godep: Package (X) not found` -- godep requires that *all* packages are in your `GOPATH`.
-    - `godep restore` will copy all dependecies in your `vendor/` directory into your `GOPATH`.
+    - `godep restore` will copy all dependencies in your `vendor/` directory into your `GOPATH`.
     - Warning: this will checkout different versions of your `GOPATH` libraries if they do not match
   - If it doesn't, you may need to pull in your requirements using `go get <dependency URL>`.
 2. Make sure you have the new version you want checked out in your `GOPATH`
-  - cd `$GOPATH/src/githbu.com/my/dependency && git checkout master && git pull`
+  - cd `$GOPATH/src/github.com/my/dependency && git checkout master && git pull`
 3. Upgrade via godep
   - `godep update github.com/my/dependency/...`
   - The `/...` will pull in all subpackages, otherwise they must be specified individually
