@@ -91,7 +91,7 @@ There should be as little overlap as possible between your README and your comme
 
 ### Repetition
 
-Ideally, each piece of information should be written in only once place.
+Ideally, each piece of information should be written in only one place.
 Otherwise, when that information changes, there are multiple places you need to update it, which very often leads to outdated documentation.
 
 If you want information in more than one place, it should still only be written once, and then included in other places through some sort of templating library or document generation.
